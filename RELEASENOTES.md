@@ -1,3 +1,9 @@
+### 0.4.2
+
+
+* parallel multi-phase crafts no longer abort configure with `"MULLE__FOO__LIBRARY` was not found", since dependency libraries are only resolved during the link phase
+* header-only (INTERFACE) libraries now leave ``LIBRARY_COMPILE_TARGET`/`LIBRARY_LINK_TARGET`` empty, so callers can distinguish them and avoid the `target "" is not built by this project` error
+
 ### 0.4.1
 
 
